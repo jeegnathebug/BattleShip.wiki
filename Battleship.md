@@ -16,4 +16,4 @@ After the ships have been positioned, the game proceeds in a series of rounds. I
 
 When all of the squares of a ship have been hit, the ship is sunk, and the ship's owner announces this (e.g. "You sank my battleship!"). If all of a player's ships have been sunk, the game is over and their opponent wins.
 
-From [Wikipedia](https://en.wikipedia.org/wiki/Battleship_(game))
+From [Wikipedia](https://en.wikipedia.org/wiki/Battleship_(game)#Description)
